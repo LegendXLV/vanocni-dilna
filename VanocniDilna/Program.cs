@@ -16,5 +16,10 @@ class Program
             input = Console.ReadLine();
             seznam.Add(input);
         }
+        
+        foreach (var darky in seznam)
+        {
+            Console.WriteLine(darky);
+        }
     }
 }
